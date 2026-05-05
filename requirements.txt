@@ -1,0 +1,4 @@
+bcrypt>=4.0.0
+hypothesis>=6.0.0
+tkcalendar>=1.6.0
+openpyxl>=3.0.0
